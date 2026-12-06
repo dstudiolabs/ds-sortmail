@@ -1,6 +1,6 @@
 # DS SortMail
 
-AI looks at every new Gmail message and tells you if it’s worth opening. Important mail on top, newsletters and junk cleared in one click. Coming soon for Mac.
+A free, open-source Mac menu bar app that sorts new mail into important, maybe and junk. Gmail, iCloud, Outlook or any IMAP mailbox.
 
 [![Latest release](https://img.shields.io/github/v/release/dstudiolabs/ds-sortmail?label=download&color=C6F43F&labelColor=0E0F12)](https://github.com/dstudiolabs/ds-sortmail/releases)
 [![macOS 14.0+](https://img.shields.io/badge/macOS-14.0%2B-0E0F12)](https://dstudio.com.ua/soft/ds-sortmail/)
@@ -12,16 +12,16 @@ AI looks at every new Gmail message and tells you if it’s worth opening. Impor
   <img src="docs/en-09-settings-account.png" width="300" alt="DS SortMail — settings account">
 </p>
 
-The app shows every new Gmail message to AI, and it gives a short verdict: important, later or junk. You see what matters first and clear out newsletters in one click.
+The app looks at every new unread email and sorts it: important, maybe later or junk. Important mail comes with a one-line reason, the rest is cleared in a click.
 
 ## Features
 
-- **AI reads every email** — And sums it up in one line: what it is and whether to open it now.
-- **Three buckets** — Important, later, junk. Important comes with a short reason why.
-- **Bulk actions** — All newsletters marked as read, all junk to the Trash. In one click.
-- **Your rules** — Describe in plain words what matters to you: “invoices, clients, tax office”.
-- **Your AI key** — We’re not in the middle: your mail goes only to your own AI.
-- **Quiet** — Notifications only for what matters. The rest waits until it suits you.
+- **AI reads every email** — Optional: with your Claude or OpenAI key, each important email gets a one-line summary.
+- **Three tabs** — Important, maybe and junk. Landed in the wrong place? Move it to another tab.
+- **Actions on the server** — Mark as read, move to Trash — and undo or restore from Trash if you change your mind.
+- **Your rules** — Always-important and never-important lists by address or word. Mark a sender important once — it sticks.
+- **Any mailbox** — Gmail, iCloud, Outlook, Yahoo, ukr.net or any IMAP server, with an app password.
+- **In the menu bar** — One click to open, no separate mail client. 17 languages, light and dark theme.
 
 17 interface languages (follows the system, switchable in Settings), light and dark theme, built-in update check.
 Everything runs on your Mac — no accounts, no servers of ours.
@@ -65,7 +65,7 @@ the build if a string is missing in any language.
 
 ## Українською
 
-**DS SortMail** — ШІ дивиться кожен новий лист Gmail і каже, чи варто відкривати. Важливе — нагору, розсилки й сміття — одним натисканням. Скоро для Mac.
+**DS SortMail** — Безкоштовна програма для Mac у рядку меню з відкритим кодом: розкладає нові листи на важливе, можна потім і сміття. Gmail, iCloud, Outlook чи будь-яка скринька IMAP.
 
 - Завантажити: [DS-SortMail.dmg](https://github.com/dstudiolabs/ds-sortmail/releases/latest/download/DS-SortMail.dmg) (або [.zip](https://github.com/dstudiolabs/ds-sortmail/releases/latest/download/DS-SortMail.zip)), macOS 14.0+, Apple Silicon і Intel.
 - Через Homebrew: `brew tap dstudiolabs/tap && brew trust dstudiolabs/tap && brew install --cask ds-sortmail`
