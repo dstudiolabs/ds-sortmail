@@ -9,8 +9,8 @@ A free, open-source Mac menu bar app that sorts new mail into important, maybe a
 **Download for macOS:** [DS-SortMail.dmg](https://github.com/dstudiolabs/ds-sortmail/releases/latest/download/DS-SortMail.dmg) · [all files](https://github.com/dstudiolabs/ds-sortmail/releases)
 
 <p align="center">
-  <img src="docs/en-03-mail-important.png" width="57.3%" alt="DS SortMail — mailbox: important" title="DS SortMail — mailbox: important">
-  <img src="docs/en-14-panel.png" width="38.7%" alt="DS SortMail — menu bar panel" title="DS SortMail — menu bar panel">
+  <img src="docs/en-03-mail-important.png" width="49.4%" alt="DS SortMail — mailbox: important" title="DS SortMail — mailbox: important">
+  <img src="docs/en-14-panel.png" width="33.4%" alt="DS SortMail — menu bar panel" title="DS SortMail — menu bar panel">
 </p>
 <p align="center">
   <img src="docs/en-11-settings-ai.png" width="32.0%" alt="DS SortMail — settings: AI" title="DS SortMail — settings: AI">
